@@ -42,7 +42,7 @@ object Economy {
         UpgradeDef("magnet", "Relic Magnet", 500, 1.55, 10, "+20% relic bonus, +8% bot speed"),
     )
 
-    /** 24 buried relics, ≈90k coins before Magnet. */
+    /** 24 buried relics, 120k coins before Magnet. */
     val RELICS: List<RelicDef> = buildList {
         repeat(10) { add(RelicDef("Coin Cache", 1_500)) }
         repeat(7) { add(RelicDef("Amber Fossil", 4_000)) }

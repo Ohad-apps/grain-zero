@@ -42,14 +42,14 @@ big circle wastes on already-clean ground.
 | Relic Magnet | 500 | 1.55 | 10 | +20% relic bonus, +8% bot speed |
 
 Total sink if you buy *everything*: ≈345k (tools) + ≈543k (upgrades) ≈ **888k**,
-against 1,000,000 grains + ≈90k of relic bonuses. Maxing out is just possible near
+against 1,000,000 grains + 120k of relic bonuses. Maxing out is just possible near
 the end; mid-game you must choose (bots vs. radius vs. next tool), but no choice
 can permanently lock you out of finishing.
 
 ## Buried relics
 
 24 relics are buried under depth ≥ 2 cells (coin caches, fossils, gems, one crown),
-worth ≈90k coins total before Magnet. A relic is revealed and paid the moment its
+worth 120k coins total before Magnet. A relic is revealed and paid the moment its
 cell reaches depth 0 — by you or by a bot — with a toast and a marker on the field.
 
 ## Endgame & replay

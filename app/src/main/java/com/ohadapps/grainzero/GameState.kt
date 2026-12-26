@@ -290,8 +290,8 @@ class GameState {
                 while (ty < grid.height) {
                     var tx = 30
                     while (tx < grid.width) {
-                        val nearA = (tx - 820) * (tx - 820) + (ty - 430) * (ty - 430) < 95 * 95
-                        val nearB = (tx - 180) * (tx - 180) + (ty - 120) * (ty - 120) < 80 * 80
+                        val nearA = (tx - 820) * (tx - 820) + (ty - 430) * (ty - 430) < 65 * 65
+                        val nearB = (tx - 180) * (tx - 180) + (ty - 120) * (ty - 120) < 65 * 65
                         if (!nearA && !nearB) grid.applyBrush(tx, ty, 38, 3f, BrushShape.SQUARE)
                         tx += 60
                     }

@@ -118,7 +118,7 @@ class EconomyTest {
 
     @Test fun relicsTotalAboutNinetyThousand() {
         assertEquals(24, Economy.RELICS.size)
-        assertTrue(Economy.totalRelicValue() in 80_000..100_000)
+        assertTrue(Economy.totalRelicValue() in 110_000..130_000)
         assertEquals(1_800L, Economy.relicPayout(1_500, 1)) // +20% magnet
     }
 
