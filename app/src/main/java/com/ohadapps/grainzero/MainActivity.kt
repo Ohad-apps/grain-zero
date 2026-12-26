@@ -491,7 +491,7 @@ private fun Hud(game: GameState, frame: Long) {
                 Text("G R A I N   Z E R O", color = Muted, fontSize = 11.sp,
                     fontWeight = FontWeight.Bold, letterSpacing = 3.sp)
                 Row(verticalAlignment = Alignment.Bottom) {
-                    Text(GameState.fmt(game.coins), color = Sand, fontSize = 34.sp,
+                    Text(GameState.fmt(game.coins), color = Sand, fontSize = 30.sp,
                         fontFamily = FontFamily.Serif, fontWeight = FontWeight.Bold)
                     Spacer(Modifier.width(6.dp))
                     Text("coins", color = Muted, fontSize = 14.sp,
@@ -541,7 +541,7 @@ private fun ShopPanel(
 ) {
     frame
     Column(
-        Modifier.width(318.dp).fillMaxHeight().background(Panel)
+        Modifier.width(300.dp).fillMaxHeight().background(Panel)
             .padding(horizontal = 14.dp, vertical = 12.dp)
             .verticalScroll(rememberScrollState())
     ) {

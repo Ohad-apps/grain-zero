@@ -68,9 +68,9 @@ class GrainGrid(val width: Int = 1000, val height: Int = 600) {
                 // Slight per-cell grain variation so dunes are not glassy.
                 val v = n + (hash01(x, y, seed) - 0.5f) * 0.14f
                 val d = when {
-                    v < 0.30f -> 0
-                    v < 0.52f -> 1
-                    v < 0.72f -> 2
+                    v < 0.27f -> 0
+                    v < 0.51f -> 1
+                    v < 0.71f -> 2
                     else -> 3
                 }
                 depths[row + x] = d.toByte()
