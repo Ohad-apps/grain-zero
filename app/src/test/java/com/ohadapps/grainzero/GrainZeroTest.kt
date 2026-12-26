@@ -251,11 +251,11 @@ class GameStateTest {
 
     @Test fun demoScenesAreSane() {
         val play = GameState(); play.demoScene("play")
-        assertTrue(play.grid.remainingGrains in 100_000 until 1_000_000L)
+        assertTrue("play remaining=${play.grid.remainingGrains}", play.grid.remainingGrains in 100_000 until 1_000_000L)
         assertEquals(2, play.bots.size)
         val radar = GameState(); radar.demoScene("radar")
-        assertTrue(radar.radarActive)
-        assertTrue(radar.grid.remainingGrains <= 20_000)
+        assertTrue("radar remaining=${radar.grid.remainingGrains}", radar.radarActive)
+        assertTrue("radar remaining=${radar.grid.remainingGrains}", radar.grid.remainingGrains <= 20_000)
         val victory = GameState(); victory.demoScene("victory")
         assertEquals(0L, victory.grid.remainingGrains)
         assertTrue(victory.won)

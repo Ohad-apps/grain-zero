@@ -297,6 +297,13 @@ class GameState {
                     }
                     ty += 60
                 }
+                // Trim island edges so the demo sits in Final Cleanup (<1%).
+                for ((cx, cy) in listOf(820 to 430, 180 to 120)) {
+                    for ((ox, oy) in listOf(52 to 0, -52 to 0, 0 to 52, 0 to -52,
+                        37 to 37, 37 to -37, -37 to 37, -37 to -37)) {
+                        grid.applyBrush(cx + ox, cy + oy, 30, 3f, BrushShape.CIRCLE)
+                    }
+                }
                 syncBots(); radarClusters = grid.densestBlocks(40, 10)
                 toast = Toast("Radar: last grains located", now())
             }

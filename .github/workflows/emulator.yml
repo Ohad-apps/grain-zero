@@ -37,13 +37,20 @@ jobs:
             adb shell settings put system accelerometer_rotation 0
             adb shell settings put system user_rotation 1
             adb install -r app/build/outputs/apk/debug/app-debug.apk
-            for scene in play radar victory; do
-              adb shell am force-stop com.ohadapps.grainzero
-              adb shell am start -f 0x10008000 -n com.ohadapps.grainzero/.MainActivity --es demo $scene
-              sleep 9
-              adb shell screencap -p /sdcard/grainzero_$scene.png
-              adb pull /sdcard/grainzero_$scene.png grainzero_$scene.png
-            done
+            adb shell am start -f 0x10008000 -n com.ohadapps.grainzero/.MainActivity --es demo play
+            sleep 9
+            adb shell screencap -p /sdcard/grainzero_play.png
+            adb pull /sdcard/grainzero_play.png grainzero_play.png
+            adb shell am force-stop com.ohadapps.grainzero
+            adb shell am start -f 0x10008000 -n com.ohadapps.grainzero/.MainActivity --es demo radar
+            sleep 9
+            adb shell screencap -p /sdcard/grainzero_radar.png
+            adb pull /sdcard/grainzero_radar.png grainzero_radar.png
+            adb shell am force-stop com.ohadapps.grainzero
+            adb shell am start -f 0x10008000 -n com.ohadapps.grainzero/.MainActivity --es demo victory
+            sleep 9
+            adb shell screencap -p /sdcard/grainzero_victory.png
+            adb pull /sdcard/grainzero_victory.png grainzero_victory.png
             adb shell am force-stop com.ohadapps.grainzero
             adb shell am start -f 0x10008000 -n com.ohadapps.grainzero/.MainActivity
             sleep 9
